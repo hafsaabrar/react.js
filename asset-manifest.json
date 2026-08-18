@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hafsaabrar/react.js.git/static/css/main.dc4d6ff2.css",
+    "main.js": "/hafsaabrar/react.js.git/static/js/main.45b27781.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/hafsaabrar/react.js.git/static/js/453.fd2f0c4a.chunk.js",
+    "index.html": "/hafsaabrar/react.js.git/index.html",
+    "main.dc4d6ff2.css.map": "/hafsaabrar/react.js.git/static/css/main.dc4d6ff2.css.map",
+    "main.45b27781.js.map": "/hafsaabrar/react.js.git/static/js/main.45b27781.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/hafsaabrar/react.js.git/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc4d6ff2.css",
+    "static/js/main.45b27781.js"
+  ]
+}
